@@ -1,0 +1,30 @@
+for software engineer + AI
+    Python
+    SQL
+    DSA
+    Statistics
+    Machine Learning
+    PyTorch
+    Deep Learning
+    Transformers
+    LLMs
+    RAG
+    MLOps
+    Docker
+    Cloud
+    Backend
+        ↓
+    AI/ML
+
+
+    #Cloud / DevOps / SRE
+    Linux
+    Networking
+    Python
+    Docker
+    Kubernetes
+    AWS/Azure/GCP
+    CI/CD
+    Terraform
+    Monitoring
+    Distributed Systems
